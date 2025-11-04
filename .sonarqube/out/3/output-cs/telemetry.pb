@@ -1,0 +1,1 @@
+€RjD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\ProjectTracker.Infrastructure.csproj¢net8.0òCSharp12

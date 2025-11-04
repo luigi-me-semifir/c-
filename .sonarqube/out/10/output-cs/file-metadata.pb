@@ -1,0 +1,9 @@
+ç
+ÅD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\obj\Debug\net8.0\ProjectTracker.Api.MvcApplicationPartsAssemblyInfo.csutf-8y
+nD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\obj\Debug\net8.0\ProjectTracker.Api.AssemblyInfo.csutf-8Ö
+zD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.csutf-8{
+pD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\obj\Debug\net8.0\ProjectTracker.Api.GlobalUsings.g.csutf-8N
+ED:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Program.csutf-8e
+\D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Middleware\ExceptionMiddleware.csutf-8c
+ZD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Controllers\ValuesController.csutf-8a
+XD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Controllers\HomeController.csutf-8

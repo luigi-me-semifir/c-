@@ -1,0 +1,16 @@
+﻿D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Class1.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Entities\Project.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Entities\TaskItem.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Enums\ProjectStatus.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Enums\TaskPriority.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Enums\TaskStatus.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Exceptions\DomainException.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Exceptions\NotFoundException.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Exceptions\ValidationException.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Interfaces\IProjectRepository.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Interfaces\ITaskRepository.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Interfaces\IUnitOfWork.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Validators\IProjectValidator.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Validators\ITaskValidator.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Validators\ProjectValidator.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Domain\Validators\TaskValidator.cs

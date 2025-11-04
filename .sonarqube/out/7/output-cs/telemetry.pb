@@ -1,0 +1,1 @@
+‚RlD:\projets\tests\netcore\ProjectTracker\ProjectTracker.ServiceDefaults\ProjectTracker.ServiceDefaults.csproj¢net8.0òCSharp12

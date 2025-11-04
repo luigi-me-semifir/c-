@@ -1,0 +1,12 @@
+﻿D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DependencyInjection.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\CreateProjectDto.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\CreateTaskDto.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\PagedResult.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\ProjectDto.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\TaskDto.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\UpdateTaskStatusDto.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Interfaces\IProjectService.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Interfaces\ITaskService.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Mappings\MappingProfile.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Services\ProjectService.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Services\TaskService.cs

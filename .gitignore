@@ -1,0 +1,96 @@
+# ==============================
+# Visual Studio / .NET
+# ==============================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Rr]elease*/
+[Dd]ebug*/
+
+# Auto-generated files
+project.lock.json
+project.fragment.lock.json
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+*.nuget.props
+*.nuget.targets
+packages/
+.nuget/
+*.bak
+
+# Rider / JetBrains
+.idea/
+*.iml
+*.DotSettings.user
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# Test results
+TestResults/
+*.coverage
+*.coveragexml
+*.trx
+*.vspx
+*.vsmdi
+
+# xUnit
+*.xml
+
+# Entity Framework Core
+Migrations/
+*.db
+*.mdf
+*.ldf
+*.sqlite
+
+# Docker / Aspire
+**/docker-compose.override.yml
+**/docker-compose.*.yml
+**/.docker/
+*.env
+.env.local
+.env.development
+.env.production
+
+# Aspire specific
+AppHost/bin/
+AppHost/obj/
+ServiceDefaults/bin/
+ServiceDefaults/obj/
+
+# OS / Tools
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.log
+*.pid
+*.seed
+*.tgz
+
+# SonarQube / Coverage
+.sonar/
+coverage/
+coverage.info
+coverage.opencover.xml
+coverage.cobertura.xml
+
+# Generated docs or builds
+publish/
+artifacts/
+
+# User secrets (do not commit)
+**/secrets.json

@@ -1,0 +1,1 @@
+zRdD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\ProjectTracker.Application.csproj¢net8.0òCSharp12

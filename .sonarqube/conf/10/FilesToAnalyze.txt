@@ -1,0 +1,15 @@
+﻿D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Controllers\HomeController.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Controllers\ValuesController.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Middleware\ExceptionMiddleware.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Program.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\obj\Debug\net8.0\ProjectTracker.Api.GlobalUsings.g.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\obj\Debug\net8.0\ProjectTracker.Api.AssemblyInfo.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\obj\Debug\net8.0\ProjectTracker.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\appsettings.Development.json
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\appsettings.json
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Dockerfile
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\ProjectTracker.Api.csproj.Backup.tmp
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\ProjectTracker.Api.http
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\Properties\launchSettings.json
+D:\projets\tests\netcore\ProjectTracker\.dockerignore

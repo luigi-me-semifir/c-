@@ -1,0 +1,16 @@
+‰
+~D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\obj\Debug\net8.0\ProjectTracker.Application.AssemblyInfo.csutf-8Ž
+‚D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.csutf-8Œ
+€D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\obj\Debug\net8.0\ProjectTracker.Application.GlobalUsings.g.csutf-8c
+ZD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Services\TaskService.csutf-8f
+]D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Services\ProjectService.csutf-8f
+]D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Mappings\MappingProfile.csutf-8f
+]D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Interfaces\ITaskService.csutf-8i
+`D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\Interfaces\IProjectService.csutf-8g
+^D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\UpdateTaskStatusDto.csutf-8[
+RD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\TaskDto.csutf-8^
+UD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\ProjectDto.csutf-8_
+VD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\PagedResult.csutf-8a
+XD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\CreateTaskDto.csutf-8d
+[D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DTOs\CreateProjectDto.csutf-8b
+YD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Application\DependencyInjection.csutf-8

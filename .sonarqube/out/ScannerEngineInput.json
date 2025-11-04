@@ -1,0 +1,336 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.0"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1762239816000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "MonProjet.NET"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.vs\\ProjectTracker\\config\\applicationhost.config,D:\\projets\\tests\\netcore\\ProjectTracker\\.vs\\ProjectTracker\\v17\\DocumentLayout.backup.json,D:\\projets\\tests\\netcore\\ProjectTracker\\.vs\\ProjectTracker\\v17\\DocumentLayout.json,D:\\projets\\tests\\netcore\\ProjectTracker\\docker-compose.yml,D:\\projets\\tests\\netcore\\ProjectTracker\\.dockerignore"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "9214518C-9B39-1007-0B09-192ACA1AC3CF,9DD32CBE-B8C6-4712-A700-559BFFB1F7CF,C187D91F-C25C-AEA8-552E-FC823D21C8B3,BE05911F-102E-4541-A739-87AFEF16B565,6363E7A9-2AE5-4C5E-9012-1A8DC7E32705,5C24ED9A-CA62-45E2-964B-1D239D034A56,2BEE6F46-9A58-4B79-91FF-53C574A38B14"
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.projectKey",
+      "value": "MonProjet.NET:9214518C-9B39-1007-0B09-192ACA1AC3CF"
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.projectName",
+      "value": "ProjectTracker.ServiceDefaults"
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.projectBaseDir",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.ServiceDefaults"
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.working.directory",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.sources",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.ServiceDefaults\\Extensions.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.ServiceDefaults\\obj\\project.assets.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.ServiceDefaults\\obj\\ProjectTracker.ServiceDefaults.csproj.nuget.dgspec.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.ServiceDefaults\\bin\\Debug\\net8.0\\ProjectTracker.ServiceDefaults.deps.json"
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\0,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\7"
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\0\\Issues.json,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\7\\Issues.json"
+    },
+    {
+      "key": "9214518C-9B39-1007-0B09-192ACA1AC3CF.sonar.cs.scanner.telemetry",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\0\\Telemetry.json,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\7\\Telemetry.json"
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.projectKey",
+      "value": "MonProjet.NET:9DD32CBE-B8C6-4712-A700-559BFFB1F7CF"
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.projectName",
+      "value": "ProjectTracker.Domain"
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.projectBaseDir",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain"
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.working.directory",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.sources",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\obj\\project.assets.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\obj\\ProjectTracker.Domain.csproj.nuget.dgspec.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\bin\\Debug\\net8.0\\ProjectTracker.Domain.deps.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Class1.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Entities\\Project.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Entities\\TaskItem.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Enums\\ProjectStatus.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Enums\\TaskPriority.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Enums\\TaskStatus.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Exceptions\\DomainException.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Exceptions\\NotFoundException.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Exceptions\\ValidationException.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Interfaces\\IProjectRepository.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Interfaces\\ITaskRepository.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Interfaces\\IUnitOfWork.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Validators\\IProjectValidator.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Validators\\ITaskValidator.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Validators\\ProjectValidator.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Domain\\Validators\\TaskValidator.cs"
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\1,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\5"
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\1\\Issues.json,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\5\\Issues.json"
+    },
+    {
+      "key": "9DD32CBE-B8C6-4712-A700-559BFFB1F7CF.sonar.cs.scanner.telemetry",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\1\\Telemetry.json,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\5\\Telemetry.json"
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.projectKey",
+      "value": "MonProjet.NET:C187D91F-C25C-AEA8-552E-FC823D21C8B3"
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.projectName",
+      "value": "ProjectTracker.Api"
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.projectBaseDir",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api"
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.working.directory",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\.sonar\\mod2"
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.sources",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\appsettings.Development.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\appsettings.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\Dockerfile,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\project.assets.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\ProjectTracker.Api.csproj.nuget.dgspec.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\Properties\\launchSettings.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\bin\\Debug\\net8.0\\appsettings.Development.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\bin\\Debug\\net8.0\\appsettings.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\bin\\Debug\\net8.0\\ProjectTracker.Api.deps.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\bin\\Debug\\net8.0\\ProjectTracker.Api.runtimeconfig.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\bin\\Debug\\net8.0\\ProjectTracker.Api.staticwebassets.endpoints.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\ApiEndpoints.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\rjsmcshtml.dswa.cache.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\rjsmrazor.dswa.cache.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\rpswa.dswa.cache.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\staticwebassets.build.endpoints.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\staticwebassets.build.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\EndpointInfo\\ProjectTracker.Api.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\Controllers\\HomeController.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\Controllers\\ValuesController.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\Middleware\\ExceptionMiddleware.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\Program.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\ProjectTracker.Api.GlobalUsings.g.cs,\"D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs\",D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\ProjectTracker.Api.AssemblyInfo.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\obj\\Debug\\net8.0\\ProjectTracker.Api.MvcApplicationPartsAssemblyInfo.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\ProjectTracker.Api.csproj.Backup.tmp,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Api\\ProjectTracker.Api.http"
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\10"
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\10\\Issues.json"
+    },
+    {
+      "key": "C187D91F-C25C-AEA8-552E-FC823D21C8B3.sonar.cs.scanner.telemetry",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\10\\Telemetry.json"
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.projectKey",
+      "value": "MonProjet.NET:BE05911F-102E-4541-A739-87AFEF16B565"
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.projectName",
+      "value": "ProjectTracker.AppHost"
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.projectBaseDir",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost"
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.working.directory",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\.sonar\\mod3"
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.sources",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\appsettings.Development.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\appsettings.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\obj\\project.assets.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\obj\\ProjectTracker.AppHost.csproj.nuget.dgspec.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\Properties\\launchSettings.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\bin\\Debug\\net8.0\\ProjectTracker.AppHost.deps.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\bin\\Debug\\net8.0\\ProjectTracker.AppHost.runtimeconfig.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\obj\\Debug\\net8.0\\AppSettingsSchema.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\obj\\Debug\\net8.0\\CombinedComponentSchema.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.AppHost\\AppHost.cs"
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\11"
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\11\\Issues.json"
+    },
+    {
+      "key": "BE05911F-102E-4541-A739-87AFEF16B565.sonar.cs.scanner.telemetry",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\11\\Telemetry.json"
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.projectKey",
+      "value": "MonProjet.NET:6363E7A9-2AE5-4C5E-9012-1A8DC7E32705"
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.projectName",
+      "value": "ProjectTracker.Tests"
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.projectBaseDir",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Tests"
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.working.directory",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\.sonar\\mod4"
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.sources",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Tests\\obj\\project.assets.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Tests\\obj\\ProjectTracker.Tests.csproj.nuget.dgspec.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Tests\\bin\\Debug\\net8.0\\ProjectTracker.Tests.deps.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Tests\\Class1.cs"
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\2,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\6"
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\2\\Issues.json,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\6\\Issues.json"
+    },
+    {
+      "key": "6363E7A9-2AE5-4C5E-9012-1A8DC7E32705.sonar.cs.scanner.telemetry",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\2\\Telemetry.json,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\6\\Telemetry.json"
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.projectKey",
+      "value": "MonProjet.NET:5C24ED9A-CA62-45E2-964B-1D239D034A56"
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.projectName",
+      "value": "ProjectTracker.Infrastructure"
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.projectBaseDir",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure"
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.working.directory",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\.sonar\\mod5"
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.sources",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\obj\\project.assets.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\obj\\ProjectTracker.Infrastructure.csproj.nuget.dgspec.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\bin\\Debug\\net8.0\\ProjectTracker.Infrastructure.deps.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\bin\\Debug\\net8.0\\ProjectTracker.Infrastructure.runtimeconfig.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\DependencyInjection.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\Persistence\\IUnitOfWork.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\Persistence\\ProjectDbContext.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\Persistence\\ProjectDbContextFactory.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\Persistence\\Repository\\ProjectRepository.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Infrastructure\\Persistence\\Repository\\TaskRepository.cs"
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\3,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\9"
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\3\\Issues.json,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\9\\Issues.json"
+    },
+    {
+      "key": "5C24ED9A-CA62-45E2-964B-1D239D034A56.sonar.cs.scanner.telemetry",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\3\\Telemetry.json,D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\9\\Telemetry.json"
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.projectKey",
+      "value": "MonProjet.NET:2BEE6F46-9A58-4B79-91FF-53C574A38B14"
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.projectName",
+      "value": "ProjectTracker.Application"
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.projectBaseDir",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application"
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.working.directory",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\.sonar\\mod6"
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.sources",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\obj\\project.assets.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\obj\\ProjectTracker.Application.csproj.nuget.dgspec.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\bin\\Debug\\net8.0\\ProjectTracker.Application.deps.json,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\DependencyInjection.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\DTOs\\CreateProjectDto.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\DTOs\\CreateTaskDto.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\DTOs\\PagedResult.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\DTOs\\ProjectDto.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\DTOs\\TaskDto.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\DTOs\\UpdateTaskStatusDto.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\Interfaces\\IProjectService.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\Interfaces\\ITaskService.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\Mappings\\MappingProfile.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\Services\\ProjectService.cs,D:\\projets\\tests\\netcore\\ProjectTracker\\ProjectTracker.Application\\Services\\TaskService.cs"
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\8"
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\8\\Issues.json"
+    },
+    {
+      "key": "2BEE6F46-9A58-4B79-91FF-53C574A38B14.sonar.cs.scanner.telemetry",
+      "value": "D:\\projets\\tests\\netcore\\ProjectTracker\\.sonarqube\\out\\8\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

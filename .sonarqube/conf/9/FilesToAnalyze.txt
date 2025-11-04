@@ -1,0 +1,6 @@
+﻿D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\DependencyInjection.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\IUnitOfWork.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\ProjectDbContext.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\ProjectDbContextFactory.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\Repository\ProjectRepository.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\Repository\TaskRepository.cs

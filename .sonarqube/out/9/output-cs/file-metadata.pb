@@ -1,0 +1,10 @@
+ê
+ÑD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\obj\Debug\net8.0\ProjectTracker.Infrastructure.AssemblyInfo.csutf-8ë
+ÖD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.csutf-8í
+ÜD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\obj\Debug\net8.0\ProjectTracker.Infrastructure.GlobalUsings.g.csutf-8z
+qD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\Repository\ProjectRepository.csutf-8w
+nD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\Repository\TaskRepository.csutf-8u
+lD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\ProjectDbContextFactory.csutf-8n
+eD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\ProjectDbContext.csutf-8i
+`D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\Persistence\IUnitOfWork.csutf-8e
+\D:\projets\tests\netcore\ProjectTracker\ProjectTracker.Infrastructure\DependencyInjection.csutf-8

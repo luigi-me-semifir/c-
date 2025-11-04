@@ -1,0 +1,1 @@
+rR\D:\projets\tests\netcore\ProjectTracker\ProjectTracker.AppHost\ProjectTracker.AppHost.csproj¢net8.0òCSharp12

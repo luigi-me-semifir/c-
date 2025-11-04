@@ -1,0 +1,1 @@
+nRXD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Tests\ProjectTracker.Tests.csproj¢net8.0òCSharp12

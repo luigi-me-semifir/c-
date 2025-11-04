@@ -1,0 +1,1 @@
+jRTD:\projets\tests\netcore\ProjectTracker\ProjectTracker.Api\ProjectTracker.Api.csproj¢net8.0òCSharp12

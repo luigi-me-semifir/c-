@@ -1,0 +1,4 @@
+﻿D:\projets\tests\netcore\ProjectTracker\ProjectTracker.AppHost\AppHost.cs
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.AppHost\appsettings.Development.json
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.AppHost\appsettings.json
+D:\projets\tests\netcore\ProjectTracker\ProjectTracker.AppHost\Properties\launchSettings.json
